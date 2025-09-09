@@ -35,7 +35,7 @@ const displayAllPlants = (plants) => {
 
         
         singlePlantCard.innerHTML = `
-            <img class="h-40 w-full object-cover rounded-lg" src="${plant.image}" alt="${plant.name}">
+            <img class="h-[250px] w-full object-cover rounded-lg" src="${plant.image}" alt="${plant.name}">
             <h3 class="font-semibold text-gray-800 cursor-pointer">${plant.name}</h3>
             <p class="text-sm text-gray-600 mb-2 cursor-pointer description">${plant.description.substring(0, 80)}...</p>
             <div class="flex items-center justify-between mb-3">
